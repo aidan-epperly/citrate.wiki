@@ -22,6 +22,7 @@ where they differ, `c64`; `c32` takes complex scalars as `vector`s where `c64` t
 - [Rational approximation](Rational-approximation-reference)
 - [Lightning Laplace solver](Lightning-Laplace-solver-reference)
 - [Curves](Curves-reference)
+- [Position-based dynamics](Position-based-dynamics-reference)
 - [complex64](complex64-reference)
 - [complex32](complex32-reference)
 - [vec](vec-reference)

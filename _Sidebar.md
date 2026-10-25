@@ -31,6 +31,7 @@
 - [Rational approximation](Rational-approximation-reference)
 - [Lightning Laplace solver](Lightning-Laplace-solver-reference)
 - [Curves](Curves-reference)
+- [Position-based dynamics](Position-based-dynamics-reference)
 - [complex64](complex64-reference)
 - [complex32](complex32-reference)
 - [vec](vec-reference)
