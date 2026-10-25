@@ -1,1 +1,24 @@
-Welcome to the citrate wiki!
+Guides:
+
+- [Getting started](Getting-started): installing, the modules, conventions
+- [Dense linear algebra](Dense-linear-algebra): solving, factorizations, eigenvalues, the SVD,
+  matrix functions, structured matrices, Fourier transforms
+- [Sparse matrices and iterative solvers](Sparse-matrices-and-iterative-solvers): sparse and block sparse storage,
+  preconditioners, multigrid, Krylov solvers
+- [Differential equations](Differential-equations): explicit, stiff, second-order and symplectic
+  integrators, implicit mechanics, boundary value problems
+- [Rational approximation](Rational-approximation): the AAA algorithm
+- [Laplace problems on polygons](Laplace-problems-on-polygons): the lightning solver
+- [Chebyshev approximation](Chebyshev-approximation)
+- [Curves](Curves)
+- [Writing generic algorithms](Writing-generic-algorithms): the `Space` interface
+- [Performance](Performance): what costs time in Luau, and what was measured
+- [Development](Development): how the code is generated, testing (also in Roblox),
+  third-party code
+
+Reference: [every public function](API-reference), generated from the source
+comments.
+
+---
+
+_Generated from [docs/README.md](https://github.com/aidan-epperly/citrate/blob/main/docs/README.md); edit it there._
