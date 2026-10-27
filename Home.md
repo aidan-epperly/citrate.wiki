@@ -11,6 +11,8 @@ Guides:
   squares, minimization, and how Chebyshev and AAA alternatives compare
 - [Graphs](Graphs): sparsity patterns as graphs, orderings for banded solvers, shortest
   paths
+- [Spatial queries](Spatial-queries): uniform grids and k-d trees, which to use, measured
+  against SciPy and Roblox's own queries
 - [Rational approximation](Rational-approximation): the AAA algorithm
 - [Laplace problems on polygons](Laplace-problems-on-polygons): the lightning solver
 - [Chebyshev approximation](Chebyshev-approximation)
