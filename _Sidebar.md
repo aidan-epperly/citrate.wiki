@@ -3,6 +3,7 @@
 **Guides**
 
 - [Getting started](Getting-started)
+- [Demos](Demos)
 - [Linear algebra: start here](Linear-algebra:-start-here)
 - [PDEs: start here](PDEs:-start-here)
 - [Dense linear algebra](Dense-linear-algebra)
