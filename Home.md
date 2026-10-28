@@ -11,6 +11,10 @@ Guides:
   integrators, implicit mechanics, boundary value problems
 - [Root finding and optimization](Root-finding-and-optimization): scalar roots and minima, systems, least
   squares, minimization, and how Chebyshev and AAA alternatives compare
+- [Random numbers and statistics](Random-numbers-and-statistics): seeded generators, distributions, weighted
+  choice, quasi-random points; means, quantiles, histograms
+- [Special functions and integration](Special-functions-and-integration): gamma, erf, Bessel functions; adaptive
+  integration; the normal distribution
 - [Graphs](Graphs): sparsity patterns as graphs, orderings for banded solvers, shortest
   paths
 - [Spatial queries](Spatial-queries): uniform grids and k-d trees, which to use, measured
@@ -19,6 +23,8 @@ Guides:
 - [Laplace problems on polygons](Laplace-problems-on-polygons): the lightning solver
 - [Chebyshev approximation](Chebyshev-approximation)
 - [Curves](Curves)
+- [Surfaces and interpolation](Surfaces-and-interpolation): surfaces through grids of points, heightfields,
+  scattered data
 - [Writing generic algorithms](Writing-generic-algorithms): the `Space` interface
 - [Performance](Performance): what costs time in Luau, and what was measured
 - [Development](Development): how the code is generated, testing (also in Roblox),
