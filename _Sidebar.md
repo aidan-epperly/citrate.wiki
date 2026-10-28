@@ -50,6 +50,7 @@
 - [Curves](Curves-reference)
 - [Surfaces](Surfaces-reference)
 - [Interpolation](Interpolation-reference)
+- [HODLR kernel matrices](HODLR-kernel-matrices-reference)
 - [Position-based dynamics](Position-based-dynamics-reference)
 - [complex64](complex64-reference)
 - [complex32](complex32-reference)

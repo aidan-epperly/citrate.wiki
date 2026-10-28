@@ -33,6 +33,7 @@ where they differ, `c64`; `c32` takes complex scalars as `vector`s where `c64` t
 - [Curves](Curves-reference)
 - [Surfaces](Surfaces-reference)
 - [Interpolation](Interpolation-reference)
+- [HODLR kernel matrices](HODLR-kernel-matrices-reference)
 - [Position-based dynamics](Position-based-dynamics-reference)
 - [complex64](complex64-reference)
 - [complex32](complex32-reference)

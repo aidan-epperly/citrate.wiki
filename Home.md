@@ -24,7 +24,7 @@ Guides:
 - [Chebyshev approximation](Chebyshev-approximation)
 - [Curves](Curves)
 - [Surfaces and interpolation](Surfaces-and-interpolation): surfaces through grids of points, heightfields,
-  scattered data
+  scattered data (thousands of points through HODLR compression)
 - [Writing generic algorithms](Writing-generic-algorithms): the `Space` interface
 - [Performance](Performance): what costs time in Luau, and what was measured
 - [Development](Development): how the code is generated, testing (also in Roblox),
