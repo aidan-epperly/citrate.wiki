@@ -3,6 +3,8 @@
 **Guides**
 
 - [Getting started](Getting-started)
+- [Linear algebra: start here](Linear-algebra:-start-here)
+- [PDEs: start here](PDEs:-start-here)
 - [Dense linear algebra](Dense-linear-algebra)
 - [Sparse matrices and iterative solvers](Sparse-matrices-and-iterative-solvers)
 - [Differential equations](Differential-equations)
@@ -33,6 +35,8 @@
 - [Root finding and optimization](Root-finding-and-optimization-reference)
 - [Graphs](Graphs-reference)
 - [Spatial queries](Spatial-queries-reference)
+- [Linear algebra, simple](Linear-algebra,-simple-reference)
+- [PDEs, simple](PDEs,-simple-reference)
 - [Chebyshev approximation](Chebyshev-approximation-reference)
 - [Rational approximation](Rational-approximation-reference)
 - [Lightning Laplace solver](Lightning-Laplace-solver-reference)

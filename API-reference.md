@@ -21,6 +21,8 @@ where they differ, `c64`; `c32` takes complex scalars as `vector`s where `c64` t
 - [Root finding and optimization](Root-finding-and-optimization-reference)
 - [Graphs](Graphs-reference)
 - [Spatial queries](Spatial-queries-reference)
+- [Linear algebra, simple](Linear-algebra,-simple-reference)
+- [PDEs, simple](PDEs,-simple-reference)
 - [Chebyshev approximation](Chebyshev-approximation-reference)
 - [Rational approximation](Rational-approximation-reference)
 - [Lightning Laplace solver](Lightning-Laplace-solver-reference)
