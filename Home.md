@@ -3,7 +3,7 @@ Guides:
 - [Getting started](Getting-started): installing, the modules, conventions
 - [Demos](Demos): the Roblox demos, with videos
 - Start here, without choosing methods: [linear algebra](Linear-algebra:-start-here) (solve equations, find
-  eigenvalues) and [PDEs](PDEs:-start-here) (Poisson's equation, heat flow and vibration on meshes)
+  eigenvalues) and [PDEs](PDEs:-start-here) (Poisson's equation, heat flow and vibration on meshes of any dimension, surfaces included)
 - [Dense linear algebra](Dense-linear-algebra): solving, factorizations, eigenvalues, the SVD,
   matrix functions, structured matrices, Fourier transforms
 - [Sparse matrices and iterative solvers](Sparse-matrices-and-iterative-solvers): sparse and block sparse storage,
