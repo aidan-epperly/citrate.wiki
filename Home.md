@@ -24,6 +24,8 @@ Guides:
 - [Laplace problems on polygons](Laplace-problems-on-polygons): the lightning solver
 - [Chebyshev approximation](Chebyshev-approximation)
 - [Curves](Curves)
+- [Rotations](Rotations): quaternions and CFrames, rotation splines, averaging, fitting,
+  integrating angular velocity
 - [Surfaces and interpolation](Surfaces-and-interpolation): surfaces through grids of points, heightfields,
   scattered data (thousands of points through HODLR compression)
 - [Writing generic algorithms](Writing-generic-algorithms): the `Space` interface

@@ -31,6 +31,7 @@ where they differ, `c64`; `c32` takes complex scalars as `vector`s where `c64` t
 - [Rational approximation](Rational-approximation-reference)
 - [Lightning Laplace solver](Lightning-Laplace-solver-reference)
 - [Curves](Curves-reference)
+- [Rotations](Rotations-reference)
 - [Surfaces](Surfaces-reference)
 - [Interpolation](Interpolation-reference)
 - [HODLR kernel matrices](HODLR-kernel-matrices-reference)
