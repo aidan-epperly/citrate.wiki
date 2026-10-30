@@ -20,6 +20,8 @@ Guides:
   paths
 - [Spatial queries](Spatial-queries): uniform grids and k-d trees, which to use, measured
   against SciPy and Roblox's own queries
+- [Geometry](Geometry): exact predicates, Delaunay triangulations and convex hulls in any
+  dimension, polygon triangulation and quality meshes, point in polygon, closest points
 - [Rational approximation](Rational-approximation): the AAA algorithm
 - [Laplace problems on polygons](Laplace-problems-on-polygons): the lightning solver
 - [Chebyshev approximation](Chebyshev-approximation)
